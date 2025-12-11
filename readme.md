@@ -10,7 +10,7 @@
 
 ![name](https://img.shields.io/badge/Vimal--Kumar-lightgrey)
 
-## Project 11 [Live Link](https://hosting-landingpage.netlify.app/)
+## Project 11 [Live Link](https://11-hostingpage.vercel.app/)
 
 - Skills Gained in this project
 
